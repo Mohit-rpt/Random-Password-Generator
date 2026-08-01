@@ -32,7 +32,7 @@ A simple, modern web application that generates secure, random passwords based o
 - No checkbox selected: "Select at least one character type!"
 - Length too short: "Password must be at least 4 characters long!"
 - Output field error: "Unable to display password. Try again!"
-- Copy failed: "Failed to copy password. Try manually!"
+- Copy failed: "Failed to copy password. Try manually"
 
 - Updated README for pull Shark achievement. 
 
