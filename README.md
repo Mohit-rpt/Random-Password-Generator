@@ -34,7 +34,7 @@ A simple, modern web application that generates secure, random passwords based o
 - Output field error: "Unable to display password. Try again!"
 - Copy failed: "Failed to copy password. Try manually!"
 
-- Updated README for pull Shark achievement. 
+ 
 
 Thanks!
 
